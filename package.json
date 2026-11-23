@@ -31,6 +31,6 @@
     "html-minifier-terser": "7.2.0",
     "npm-check-updates": "23.1.1",
     "sass": "1.108.2",
-    "terser": "5.51.2"
+    "terser": "5.51.4"
   }
 }

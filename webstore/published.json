@@ -55,6 +55,13 @@
         },
         "defaultHash": "ecc1e712629d556a"
     },
+    "sk": {
+        "hashes": {
+            "chrome": "1ec318dcbf35456e",
+            "edge": "c4b884416f212077"
+        },
+        "defaultHash": "ecc1e712629d556a"
+    },
     "zh_CN": {
         "hashes": {
             "chrome": "1cfee88a780bdf9c",
